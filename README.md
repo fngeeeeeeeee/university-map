@@ -12,6 +12,10 @@
 [![License](https://img.shields.io/badge/license-MIT-b93a2c?style=flat-square)](LICENSE)
 [![PRs](https://img.shields.io/badge/PRs-welcome-3f6a55?style=flat-square)](#)
 
+<img src="docs/preview.png" alt="界面预览：一张从中国画到马来西亚的地图，右侧是同学列表" width="100%">
+
+<sub>截图里的名字和学校都是虚构的示例数据</sub>
+
 </div>
 
 ---

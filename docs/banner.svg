@@ -32,13 +32,13 @@
   </g>
 
   <!-- 连线：一把尺，量两地的距离 -->
-  <path d="M690 214 C 820 190, 890 96, 1058 78" fill="none" stroke="url(#route)" stroke-width="2.2"
+  <path d="M788 218 C 890 206, 962 116, 1094 86" fill="none" stroke="url(#route)" stroke-width="2.2"
         stroke-dasharray="7 6" stroke-linecap="round"/>
-  <circle cx="690" cy="214" r="7" fill="#b93a2c" opacity="0.92"/>
-  <circle cx="690" cy="214" r="13" fill="none" stroke="#b93a2c" stroke-width="1" opacity="0.35"/>
-  <circle cx="1058" cy="78" r="7" fill="#3f6a55" opacity="0.92"/>
-  <circle cx="1058" cy="78" r="13" fill="none" stroke="#3f6a55" stroke-width="1" opacity="0.35"/>
-  <text x="874" y="176" text-anchor="middle" font-family="Georgia, 'Songti SC', serif" font-size="15"
+  <circle cx="788" cy="218" r="7" fill="#b93a2c" opacity="0.92"/>
+  <circle cx="788" cy="218" r="13" fill="none" stroke="#b93a2c" stroke-width="1" opacity="0.35"/>
+  <circle cx="1094" cy="86" r="7" fill="#3f6a55" opacity="0.92"/>
+  <circle cx="1094" cy="86" r="13" fill="none" stroke="#3f6a55" stroke-width="1" opacity="0.35"/>
+  <text x="962" y="196" text-anchor="middle" font-family="Georgia, 'Songti SC', serif" font-size="15"
         fill="#7d8b7a" letter-spacing="1">2,996 km</text>
 
   <!-- 印章 -->
@@ -53,8 +53,8 @@
         fill="#2c3a32" letter-spacing="4">我们的大学地图</text>
   <text x="216" y="176" font-family="'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20"
         fill="#6d7c70" letter-spacing="2">毕业后，我们把坐标留在了哪里</text>
-  <text x="216" y="210" font-family="Georgia, 'Times New Roman', serif" font-size="14"
-        fill="#9aa79b" letter-spacing="3">A POSTCARD WALL OF WHERE WE ALL ENDED UP</text>
+  <text x="216" y="210" font-family="Georgia, 'Times New Roman', serif" font-size="13.5"
+        fill="#9aa79b" letter-spacing="2">A POSTCARD WALL OF WHERE WE ALL ENDED UP</text>
 
   <!-- 底部标签 -->
   <text x="1110" y="252" text-anchor="end" font-family="'PingFang SC', sans-serif" font-size="13"
