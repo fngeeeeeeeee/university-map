@@ -1,0 +1,40 @@
+{
+  "name": "university-map",
+  "version": "1.0.0",
+  "description": "我们的大学地图：一张可以点的地图，记录高中同学散落在哪些大学（Node + Express + ECharts，无构建步骤）",
+  "main": "server.js",
+  "type": "commonjs",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "build:maps": "node tools/build-asia.js",
+    "build:cities": "node tools/build-cities.js",
+    "snapshot": "node tools/build-snapshot.js",
+    "test:rooms": "node tools/room-test.js"
+  },
+  "keywords": [
+    "map",
+    "echarts",
+    "express",
+    "geojson",
+    "classmates",
+    "china",
+    "malaysia",
+    "no-build"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fngeeeeeeeee/university-map.git"
+  },
+  "homepage": "https://github.com/fngeeeeeeeee/university-map#readme",
+  "bugs": {
+    "url": "https://github.com/fngeeeeeeeee/university-map/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}

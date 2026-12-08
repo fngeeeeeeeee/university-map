@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="我们的大学地图 · 毕业后，我们把坐标留在了哪里">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbf8ef"/>
+      <stop offset="55%" stop-color="#f6f4e9"/>
+      <stop offset="100%" stop-color="#eaf1e6"/>
+    </linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#b9c8b2" opacity="0.45"/>
+    </pattern>
+    <linearGradient id="route" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#b93a2c" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#3f6a55" stop-opacity="0.75"/>
+    </linearGradient>
+    <filter id="sealShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#b93a2c" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="280" fill="url(#paper)"/>
+  <rect width="1200" height="280" fill="url(#dots)"/>
+
+  <!-- 经纬网格 -->
+  <g stroke="#8fa992" stroke-width="0.8" opacity="0.18">
+    <line x1="0" y1="70"  x2="1200" y2="70"/>
+    <line x1="0" y1="140" x2="1200" y2="140"/>
+    <line x1="0" y1="210" x2="1200" y2="210"/>
+    <line x1="150" y1="0" x2="150" y2="280"/>
+    <line x1="450" y1="0" x2="450" y2="280"/>
+    <line x1="750" y1="0" x2="750" y2="280"/>
+    <line x1="1050" y1="0" x2="1050" y2="280"/>
+  </g>
+
+  <!-- 连线：一把尺，量两地的距离 -->
+  <path d="M690 214 C 820 190, 890 96, 1058 78" fill="none" stroke="url(#route)" stroke-width="2.2"
+        stroke-dasharray="7 6" stroke-linecap="round"/>
+  <circle cx="690" cy="214" r="7" fill="#b93a2c" opacity="0.92"/>
+  <circle cx="690" cy="214" r="13" fill="none" stroke="#b93a2c" stroke-width="1" opacity="0.35"/>
+  <circle cx="1058" cy="78" r="7" fill="#3f6a55" opacity="0.92"/>
+  <circle cx="1058" cy="78" r="13" fill="none" stroke="#3f6a55" stroke-width="1" opacity="0.35"/>
+  <text x="874" y="176" text-anchor="middle" font-family="Georgia, 'Songti SC', serif" font-size="15"
+        fill="#7d8b7a" letter-spacing="1">2,996 km</text>
+
+  <!-- 印章 -->
+  <g filter="url(#sealShadow)">
+    <rect x="86" y="92" width="92" height="92" rx="16" fill="#b93a2c"/>
+    <text x="132" y="152" text-anchor="middle" font-family="'Songti SC', 'SimSun', 'STSong', serif"
+          font-size="54" fill="#fdf6ec">同</text>
+  </g>
+
+  <!-- 标题 -->
+  <text x="212" y="132" font-family="'Songti SC', 'SimSun', 'STSong', serif" font-size="52"
+        fill="#2c3a32" letter-spacing="4">我们的大学地图</text>
+  <text x="216" y="176" font-family="'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20"
+        fill="#6d7c70" letter-spacing="2">毕业后，我们把坐标留在了哪里</text>
+  <text x="216" y="210" font-family="Georgia, 'Times New Roman', serif" font-size="14"
+        fill="#9aa79b" letter-spacing="3">A POSTCARD WALL OF WHERE WE ALL ENDED UP</text>
+
+  <!-- 底部标签 -->
+  <text x="1110" y="252" text-anchor="end" font-family="'PingFang SC', sans-serif" font-size="13"
+        fill="#8b998c" letter-spacing="1">Node · Express · ECharts · 无构建步骤</text>
+</svg>

@@ -1,0 +1,33 @@
+# 依赖
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# ——— 运行时数据：绝不入库 ———
+# 里面是同学填的真实姓名、学校、城市、照片
+data.json
+data.json.tmp
+*.broken-*
+uploads/
+rooms/
+rooms.json
+
+# 密钥与口令：首次启动自动生成，只应存在你自己的服务器上
+room-secret.txt
+room-admin-code.txt
+
+# 部署包（内含一份 data.json 与照片）
+map-deploy.tgz
+
+# 本机工具配置（含本地命令记录）
+.claude/
+
+# 快照中间产物（含同学照片）
+tools/tmp/snapshot-photos/
+
+# 编辑器 / 系统杂物
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
